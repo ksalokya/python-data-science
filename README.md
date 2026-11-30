@@ -1,15 +1,15 @@
 # python-data-science
 
-Python, NumPy, pandas, Matplotlib, seaborn notebooks.
+Python fundamentals and data-science library cheat sheets with Jupyter notebooks.
 
-Consolidated from separate repos with full commit history preserved. Extra branches from the originals are kept as `archive/<repo>/<branch>`.
+Consolidated from separate repos with full commit history preserved.
 
-| Folder | Original repo |
+| Folder | Description |
 |---|---|
-| [python](python/) | ksalokya/python |
-| [NumPy](NumPy/) | ksalokya/NumPy |
-| [pandas](pandas/) | ksalokya/pandas |
-| [Matplotlib](Matplotlib/) | ksalokya/Matplotlib |
-| [seaborn](seaborn/) | ksalokya/seaborn |
-| [json](json/) | ksalokya/json |
-| [tools_and_technology](tools_and_technology/) | ksalokya/tools_and_technology |
+| [python](python/) | Python fundamentals: ~150 practice scripts from basics to OOP and file handling |
+| [NumPy](NumPy/) | NumPy cheat sheet + notebook: arrays, indexing, broadcasting, math ops |
+| [pandas](pandas/) | pandas cheat sheet + notebook: Series, DataFrames, cleaning, grouping |
+| [Matplotlib](Matplotlib/) | Matplotlib cheat sheet + notebook: line, bar, scatter, histogram plots |
+| [seaborn](seaborn/) | seaborn cheat sheet + notebook: statistical plots |
+| [json](json/) | Working with JSON in Python: cheat sheet + notebook |
+| [tools_and_technology](tools_and_technology/) | 8 lab notebooks from Tools & Technology coursework |
